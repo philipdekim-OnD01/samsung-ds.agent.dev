@@ -1,0 +1,35 @@
+{
+  "description": "Synthetic learning data only",
+  "documents": [
+    {
+      "id": "D1",
+      "text": "etch chamber pressure drift can trigger investigation. Check pressure sensor and equipment log."
+    },
+    {
+      "id": "D2",
+      "text": "wafer inspection detects surface defects. Compare defect map and previous lots."
+    },
+    {
+      "id": "D3",
+      "text": "deposition temperature stability matters. Review heater readings and calibration."
+    },
+    {
+      "id": "D4",
+      "text": "maintenance log records chamber cleaning and preventive maintenance."
+    }
+  ],
+  "events": [
+    {
+      "lot": "LOT-001",
+      "pressure": 101
+    },
+    {
+      "lot": "LOT-002",
+      "pressure": 145
+    },
+    {
+      "lot": "LOT-003",
+      "pressure": 99
+    }
+  ]
+}
